@@ -1,0 +1,36 @@
+{
+  "name": "@molinoycata/elo-rating",
+  "version": "1.0.0",
+  "description": "ELO rating system for EVOO competition consistency measurement",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "elo",
+    "rating",
+    "evoo",
+    "olive-oil",
+    "competition"
+  ],
+  "author": "giropa832",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  }
+}

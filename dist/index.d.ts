@@ -1,0 +1,3 @@
+export type { MedalLevel, EloCompetitionResult, EloEntity, EloAuthority, EloMatchRecord, EloResult, ResolveMedalFn, } from "./types.js";
+export { ELO_INITIAL_RATING, ELO_CALIBRATION_MATCHES, ELO_DECAY_RETENTION, ELO_MAX_INACTIVE_SEASONS, SELECTIVITY_ANCHORS, parseSeasonYear, applySeasonDecay, calculateVirtualOpponentRating, calculateExpected, getMedalMultiplier, calculateKFactor, applyEloUpdate, calculateAllEloRatings, } from "./elo.js";
+//# sourceMappingURL=index.d.ts.map
